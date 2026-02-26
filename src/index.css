@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+
+
+/* Dark Theme Defaults */
+html,
+body {
+  background-color: #0f172a;
+  /* slate-900 */
+  color: #e5e7eb;
+  /* gray-200 */
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Improve Text Rendering */
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Selection Styling */
+::selection {
+  background: #38bdf8;
+  /* sky-400 */
+  color: black;
+}
+
+/* Scrollbar Styling (subtle & modern) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Link & Interaction Polish */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.2s ease;
+}
+
+a:hover {
+  color: #38bdf8;
+}
+
+
+
+/* Utility Classes (useful in portfolio) */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
